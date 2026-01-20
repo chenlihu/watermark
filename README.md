@@ -1,5 +1,67 @@
-# Vue 3 + Vite
+# Secure Watermark Tool (安全水印工具)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+基于 Vue 3 + Vite + Element Plus 开发的纯前端图片水印工具。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## ✨ 特性
+
+- **🛡️ 隐私安全**：所有图片处理均在浏览器本地完成（基于 Canvas），无需上传至服务器，确保您的证件和隐私图片绝对安全。
+- **💎 高保真导出**：导出的图片分辨率与原图完全一致，不会因为屏幕预览而压缩尺寸。
+- **🎨 灵活定制**：
+  - 支持 **平铺** 和 **单点** 两种模式。
+  - 可自定义水印文字、颜色、透明度、大小、旋转角度。
+  - 可调整水印间距（平铺模式）或位置（单点模式）。
+- **⚡️ 极速体验**：无需安装任何软件，浏览器打开即用。
+
+## 🛠️ 技术栈
+
+- [Vue 3](https://vuejs.org/) - 渐进式 JavaScript 框架
+- [Vite](https://vitejs.dev/) - 下一代前端开发与构建工具
+- [Element Plus](https://element-plus.org/) - 基于 Vue 3 的组件库
+
+## 🚀 快速开始
+
+### 1. 环境准备
+
+请确保您的电脑上已安装 [Node.js](https://nodejs.org/) (推荐 v16+)。
+
+### 2. 安装依赖
+
+在项目根目录下运行以下命令安装所需依赖：
+
+```bash
+npm install
+```
+
+### 3. 启动开发服务器
+
+运行以下命令启动本地开发预览：
+
+```bash
+npm run dev
+```
+
+启动后，浏览器通常会自动打开 `http://localhost:5173`。
+
+### 4. 项目构建
+
+如果您需要部署到生产环境（如 GitHub Pages 或静态服务器），请运行：
+
+```bash
+npm run build
+```
+
+构建产物将输出到 `dist` 目录。
+
+## 📖 使用指南
+
+1. **上传图片**：点击左侧侧边栏的“选择图片”按钮，上传需要添加水印的图片（支持 PNG, JPG 等常见格式）。
+2. **调整参数**：
+   - **文字**：输入您想要的水印内容（如“仅供办理入职使用”）。
+   - **模式**：切换“平铺”或“单点”查看不同效果。
+   - **样式**：拖动滑块调整透明度、角度、大小和颜色，直到满意为止。
+3. **导出**：点击左侧底部的绿色“导出图片”按钮，带水印的图片将自动下载到您的本地。
+
+---
+
+此项目仅供学习和个人使用。
+
